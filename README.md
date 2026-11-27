@@ -1,5 +1,5 @@
 # VirtoolsHost
-Standalone Virtools 3DVIA Player for Windows. Drag, drop, play – no browser needed.
+Standalone Virtools 3DVIA Player for Windows. Drag, drop, play – no browser needed. And works on Linux/Wine too.
 
 ## Usage
 
