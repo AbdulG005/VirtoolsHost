@@ -1,5 +1,5 @@
 # VirtoolsHost
-Standalone Virtools 3DVIA Player for Windows. Drag, drop, play – no browser needed. And works on Linux/Wine too.
+Standalone Virtools 3DVIA Player for Windows. Drag, drop, play – no browser needed. And works on Linux/Wine too. But it might need all the GStreamer plugins.
 
 ## Usage
 
